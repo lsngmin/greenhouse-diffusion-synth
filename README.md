@@ -8,6 +8,12 @@ Code and result files for reproducing the experiments, tables and figures of the
 >
 > 정이나, 손수락, 이승민, "시설원예 환경 예측을 위한 확산 모델 기반 합성 시계열의 실제 데이터 대체 가능성 평가", 한국정보전자통신기술학회 논문지, 2026.
 
+## Summary
+
+Greenhouses that have just started operating have too little measured data to train a climate forecasting model. This study tests whether synthetic time series can stand in for measured data when forecasting indoor temperature in a tomato greenhouse, and whether adding them helps. A diffusion model (Diffusion-TS) generates indoor temperature conditioned on observed external variables, and PatchTST and GRU forecasters trained on the synthetic data are compared with those trained on real data under the same training budget.
+
+With two weeks of data, training on conditional synthetic temperature raised MAE by 0.09 °C (PatchTST) and 0.13 °C (GRU) relative to real data; with the full winter, MAE was lower by 0.09 °C and 0.06 °C. Adding synthetic data improved on simply duplicating real data only slightly, and only with the full winter. Two weeks of observations may therefore be enough to generate substitute training data for a newly operating greenhouse.
+
 ## Contents
 
 | Path | Description |

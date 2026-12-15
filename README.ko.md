@@ -8,6 +8,12 @@
 >
 > Evaluating the Potential of Diffusion-Generated Synthetic Time Series to Substitute Real Data for Greenhouse Climate Forecasting
 
+## 요약
+
+가동 초기 온실은 환경 예측 모델을 학습할 실측 자료가 부족합니다. 이 연구는 토마토 온실의 실내온도 예측에서 합성 시계열이 실측 자료를 대신할 수 있는지, 추가했을 때 도움이 되는지를 평가합니다. 확산 모델(Diffusion-TS)로 외부 변수의 실측값을 조건으로 실내온도를 생성하고, 이 자료로 학습한 PatchTST와 GRU를 같은 학습량에서 실측 자료로 학습한 경우와 비교했습니다.
+
+2주 조건에서 조건부 합성 온도로 학습하면 MAE가 실측 대비 PatchTST 0.09℃, GRU 0.13℃ 높았고, 겨울 전체 조건에서는 각각 0.09℃, 0.06℃ 낮았습니다. 합성 자료를 추가한 효과는 실측 자료를 복제한 경우와 비교해 겨울 전체 조건에서만 소폭 나타났습니다. 따라서 2주간의 관측만으로도 가동 초기 온실의 대체 학습 자료를 만들 수 있을 것으로 보입니다.
+
 ## 구성
 
 | 경로 | 내용 |
