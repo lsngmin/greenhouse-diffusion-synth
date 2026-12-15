@@ -1,0 +1,12 @@
+{
+  "_note": "Navarra second site (real RH sensor): 6 channels incl. RH_in, previous winter -> current winter, same design as Cartagena.",
+  "raw_dir": "data/raw/nutricontrol", "out_dir": "data/processed_navarra",
+  "freq_minutes": 15, "window_steps": 96, "train_stride_steps": 24,
+  "rules": {"rad_zero_fill_threshold": 5.0, "env_max_gap_steps": 8, "actuator_max_stale_steps": 12,
+            "clip": {"T_in": [-10, 60], "T_out": [-20, 50], "RH_in": [0, 100], "RH_out": [0, 100], "Rad": [0, 1500], "Wind": [0, 200], "VentSP": [0, 45], "Window": [0, 100]}},
+  "common_channels": ["T_in", "T_out", "RH_out", "Rad", "VentSP"],
+  "sites": {"navarra": {"compartments": ["comp0", "comp1"], "comp_file": "Navarra_{comp}_15min.csv", "meteo_file": "Navarra_meteo_15min.csv",
+            "has_abs_humidity": false, "extended_channels": {}, "trim": null,
+            "channels": ["T_in", "RH_in", "T_out", "RH_out", "Rad", "VentSP"],
+            "splits": {"train": ["2023-11-01", "2024-02-14"], "val": ["2024-02-15", "2024-02-28"], "test": ["2024-11-01", "2025-02-16"]}, "gap_hours": 24}}
+}

@@ -1,0 +1,11 @@
+{
+  "_note": "Summer variant: previous summer -> current summer, Cartagena only.",
+  "raw_dir": "data/raw/nutricontrol", "out_dir": "data/processed_summer",
+  "freq_minutes": 15, "window_steps": 96, "train_stride_steps": 24,
+  "rules": {"rad_zero_fill_threshold": 5.0, "env_max_gap_steps": 8, "actuator_max_stale_steps": 12,
+            "clip": {"T_in": [-10, 60], "T_out": [-20, 50], "RH_in": [0, 100], "RH_out": [0, 100], "Rad": [0, 1500], "Wind": [0, 200], "VentSP": [0, 45], "Window": [0, 100]}},
+  "common_channels": ["T_in", "T_out", "RH_out", "Rad", "VentSP"],
+  "sites": {"cartagena": {"compartments": ["comp0", "comp1", "comp2"], "comp_file": "Cartagena_{comp}_15min.csv", "meteo_file": "Cartagena_meteo_15min.csv",
+            "has_abs_humidity": false, "extended_channels": {}, "trim": ["2024-04-11 00:00", "2026-02-16 23:45"],
+            "splits": {"train": ["2024-06-01", "2024-08-17"], "val": ["2024-08-18", "2024-08-31"], "test": ["2025-06-01", "2025-08-31"]}, "gap_hours": 24}}
+}

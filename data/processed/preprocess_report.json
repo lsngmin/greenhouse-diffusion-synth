@@ -1,0 +1,237 @@
+[
+  {
+    "tag": "cartagena_comp0",
+    "meta": {
+      "comp_path": "data/raw/nutricontrol/Cartagena_comp0_15min.csv",
+      "window_cols": [
+        "WINDOW_0_Cartagena_comp0",
+        "WINDOW_1_Cartagena_comp0",
+        "WINDOW_2_Cartagena_comp0"
+      ],
+      "hum_col": null,
+      "extended": {
+        "DEST": "DEST_Cartagena_comp0"
+      },
+      "n_rows_grid": 69793,
+      "start": "2024-03-06 17:45:00",
+      "end": "2026-03-03 17:45:00"
+    },
+    "rule_stats": {
+      "rad_missing_before": 0.37204579025110784,
+      "rad_missing_after": 0.027111029049729198
+    },
+    "grid_rows": 64992,
+    "grid_days": 677.0,
+    "common": {
+      "windows": {
+        "n_candidate": 2705,
+        "n_valid": 2490,
+        "fail_by_reason": {
+          "gap_T_in": 197,
+          "gap_T_out": 197,
+          "gap_RH_out": 197,
+          "gap_Rad": 182,
+          "stale_VentSP": 192,
+          "nan_after_fill": 195
+        }
+      },
+      "per_split": {
+        "train": 391,
+        "val": 49,
+        "test": 406,
+        "": 1644
+      },
+      "extra_masks": {
+        "train_allseason": 1853
+      },
+      "midnight_aligned_valid_days": 626,
+      "midnight_aligned_per_split": {
+        "train": 99,
+        "val": 13,
+        "test": 102
+      }
+    },
+    "extended": {
+      "channels": [
+        "DEST"
+      ],
+      "windows": {
+        "n_candidate": 2705,
+        "n_valid": 2466,
+        "fail_by_reason": {
+          "gap_T_in": 197,
+          "gap_T_out": 197,
+          "gap_RH_out": 197,
+          "gap_Rad": 182,
+          "stale_VentSP": 192,
+          "stale_DEST": 205,
+          "nan_after_fill": 195
+        }
+      },
+      "per_split": {
+        "train": 387,
+        "val": 45,
+        "test": 406,
+        "": 1628
+      }
+    }
+  },
+  {
+    "tag": "cartagena_comp1",
+    "meta": {
+      "comp_path": "data/raw/nutricontrol/Cartagena_comp1_15min.csv",
+      "window_cols": [
+        "WINDOW_0_Cartagena_comp1",
+        "WINDOW_1_Cartagena_comp1",
+        "WINDOW_2_Cartagena_comp1",
+        "WINDOW_3_Cartagena_comp1",
+        "WINDOW_4_Cartagena_comp1"
+      ],
+      "hum_col": null,
+      "extended": {
+        "DEST": "DEST_Cartagena_comp1"
+      },
+      "n_rows_grid": 69793,
+      "start": "2024-03-06 17:45:00",
+      "end": "2026-03-03 17:45:00"
+    },
+    "rule_stats": {
+      "rad_missing_before": 0.37204579025110784,
+      "rad_missing_after": 0.027111029049729198
+    },
+    "grid_rows": 64992,
+    "grid_days": 677.0,
+    "common": {
+      "windows": {
+        "n_candidate": 2705,
+        "n_valid": 2494,
+        "fail_by_reason": {
+          "gap_T_in": 197,
+          "gap_T_out": 197,
+          "gap_RH_out": 197,
+          "gap_Rad": 182,
+          "stale_VentSP": 188,
+          "nan_after_fill": 195
+        }
+      },
+      "per_split": {
+        "train": 395,
+        "val": 49,
+        "test": 402,
+        "": 1648
+      },
+      "extra_masks": {
+        "train_allseason": 1861
+      },
+      "midnight_aligned_valid_days": 627,
+      "midnight_aligned_per_split": {
+        "train": 100,
+        "val": 13,
+        "test": 101
+      }
+    },
+    "extended": {
+      "channels": [
+        "DEST"
+      ],
+      "windows": {
+        "n_candidate": 2705,
+        "n_valid": 2486,
+        "fail_by_reason": {
+          "gap_T_in": 197,
+          "gap_T_out": 197,
+          "gap_RH_out": 197,
+          "gap_Rad": 182,
+          "stale_VentSP": 188,
+          "stale_DEST": 181,
+          "nan_after_fill": 195
+        }
+      },
+      "per_split": {
+        "train": 395,
+        "val": 49,
+        "test": 402,
+        "": 1640
+      }
+    }
+  },
+  {
+    "tag": "cartagena_comp2",
+    "meta": {
+      "comp_path": "data/raw/nutricontrol/Cartagena_comp2_15min.csv",
+      "window_cols": [
+        "WINDOW_0_Cartagena_comp2",
+        "WINDOW_1_Cartagena_comp2",
+        "WINDOW_2_Cartagena_comp2",
+        "WINDOW_3_Cartagena_comp2",
+        "WINDOW_4_Cartagena_comp2"
+      ],
+      "hum_col": null,
+      "extended": {
+        "DEST": "DEST_Cartagena_comp2"
+      },
+      "n_rows_grid": 69793,
+      "start": "2024-03-06 17:45:00",
+      "end": "2026-03-03 17:45:00"
+    },
+    "rule_stats": {
+      "rad_missing_before": 0.37204579025110784,
+      "rad_missing_after": 0.027111029049729198
+    },
+    "grid_rows": 64992,
+    "grid_days": 677.0,
+    "common": {
+      "windows": {
+        "n_candidate": 2705,
+        "n_valid": 2493,
+        "fail_by_reason": {
+          "gap_T_in": 202,
+          "gap_T_out": 197,
+          "gap_RH_out": 197,
+          "gap_Rad": 182,
+          "stale_VentSP": 183,
+          "nan_after_fill": 199
+        }
+      },
+      "per_split": {
+        "train": 395,
+        "val": 49,
+        "test": 406,
+        "": 1643
+      },
+      "extra_masks": {
+        "train_allseason": 1865
+      },
+      "midnight_aligned_valid_days": 627,
+      "midnight_aligned_per_split": {
+        "train": 100,
+        "val": 13,
+        "test": 102
+      }
+    },
+    "extended": {
+      "channels": [
+        "DEST"
+      ],
+      "windows": {
+        "n_candidate": 2705,
+        "n_valid": 2489,
+        "fail_by_reason": {
+          "gap_T_in": 202,
+          "gap_T_out": 197,
+          "gap_RH_out": 197,
+          "gap_Rad": 182,
+          "stale_VentSP": 183,
+          "stale_DEST": 177,
+          "nan_after_fill": 199
+        }
+      },
+      "per_split": {
+        "train": 395,
+        "val": 49,
+        "test": 406,
+        "": 1639
+      }
+    }
+  }
+]

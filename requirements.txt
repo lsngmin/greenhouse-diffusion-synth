@@ -1,0 +1,12 @@
+# Main environment (Python 3.11). Full list: envs/gh-diff.freeze.txt
+# Install the PyTorch build that matches your CUDA version; the paper used torch 2.6.0 + cu124.
+torch==2.6.0
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.1
+PyYAML==6.0.3
+einops==0.8.2
+ema-pytorch==0.8.3
+tqdm==4.70.0

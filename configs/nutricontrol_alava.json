@@ -1,0 +1,12 @@
+{
+  "_note": "Alava third site (potato, heated greenhouse, real RH sensor). VentSP is constant -> PIPE_TEMP (heating pipe temperature) as control channel. Winter1 (2023-24) train -> winter2 (2024-25) test; winter3 (2025-26) reserved.",
+  "raw_dir": "data/raw/nutricontrol", "out_dir": "data/processed_alava",
+  "freq_minutes": 15, "window_steps": 96, "train_stride_steps": 24,
+  "rules": {"rad_zero_fill_threshold": 5.0, "env_max_gap_steps": 8, "actuator_max_stale_steps": 12,
+            "clip": {"T_in": [-10, 60], "T_out": [-20, 50], "RH_in": [0, 100], "RH_out": [0, 100], "Rad": [0, 1500], "Wind": [0, 200], "VentSP": [0, 45], "Window": [0, 100], "PIPE_TEMP": [0, 90]}},
+  "common_channels": ["T_in", "T_out", "RH_out", "Rad", "VentSP"],
+  "sites": {"alava": {"compartments": ["single"], "comp_file": "Alava_15min.csv", "meteo_file": null,
+            "has_abs_humidity": false, "extended_channels": {"PIPE_TEMP": "PIPE_TEMP_"}, "trim": null,
+            "channels": ["T_in", "RH_in", "T_out", "RH_out", "Rad", "PIPE_TEMP"],
+            "splits": {"train": ["2023-11-07", "2024-02-14"], "val": ["2024-02-15", "2024-02-28"], "test": ["2024-11-01", "2025-02-16"], "test_w3": ["2025-11-01", "2026-02-16"]}, "gap_hours": 24}}
+}

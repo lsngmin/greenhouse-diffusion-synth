@@ -1,0 +1,100 @@
+[
+  {
+    "tag": "navarra_comp0",
+    "meta": {
+      "comp_path": "data/raw/nutricontrol/Navarra_comp0_15min.csv",
+      "window_cols": [
+        "WINDOW_0_Navarra_comp0"
+      ],
+      "hum_col": null,
+      "extended": {},
+      "n_rows_grid": 168668,
+      "start": "2021-05-11 16:00:00",
+      "end": "2026-03-03 14:45:00"
+    },
+    "rule_stats": {
+      "rad_missing_before": 0.3765859558422463,
+      "rad_missing_after": 0.043831669314867074
+    },
+    "grid_rows": 168668,
+    "grid_days": 1756.9583333333333,
+    "common": {
+      "windows": {
+        "n_candidate": 7024,
+        "n_valid": 6071,
+        "fail_by_reason": {
+          "gap_T_in": 771,
+          "gap_RH_in": 805,
+          "gap_T_out": 639,
+          "gap_RH_out": 26,
+          "gap_Rad": 593,
+          "stale_VentSP": 698,
+          "nan_after_fill": 799
+        }
+      },
+      "per_split": {
+        "train": 402,
+        "val": 43,
+        "test": 391,
+        "": 5235
+      },
+      "extra_masks": {},
+      "midnight_aligned_valid_days": 0,
+      "midnight_aligned_per_split": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "extended": null
+  },
+  {
+    "tag": "navarra_comp1",
+    "meta": {
+      "comp_path": "data/raw/nutricontrol/Navarra_comp1_15min.csv",
+      "window_cols": [
+        "WINDOW_0_Navarra_comp1"
+      ],
+      "hum_col": null,
+      "extended": {},
+      "n_rows_grid": 168668,
+      "start": "2021-05-11 16:00:00",
+      "end": "2026-03-03 14:45:00"
+    },
+    "rule_stats": {
+      "rad_missing_before": 0.3765859558422463,
+      "rad_missing_after": 0.043831669314867074
+    },
+    "grid_rows": 168668,
+    "grid_days": 1756.9583333333333,
+    "common": {
+      "windows": {
+        "n_candidate": 7024,
+        "n_valid": 5923,
+        "fail_by_reason": {
+          "gap_T_in": 841,
+          "gap_RH_in": 912,
+          "gap_T_out": 639,
+          "gap_RH_out": 26,
+          "gap_Rad": 593,
+          "stale_VentSP": 761,
+          "nan_after_fill": 904
+        }
+      },
+      "per_split": {
+        "train": 388,
+        "val": 43,
+        "test": 393,
+        "": 5099
+      },
+      "extra_masks": {},
+      "midnight_aligned_valid_days": 0,
+      "midnight_aligned_per_split": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "extended": null
+  }
+]

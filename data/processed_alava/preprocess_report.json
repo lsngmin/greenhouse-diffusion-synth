@@ -1,0 +1,79 @@
+[
+  {
+    "tag": "alava_single",
+    "meta": {
+      "comp_path": "data/raw/nutricontrol/Alava_15min.csv",
+      "window_cols": [
+        "WINDOW_0_Alava",
+        "WINDOW_1_Alava"
+      ],
+      "hum_col": null,
+      "extended": {
+        "PIPE_TEMP": "PIPE_TEMP_Alava"
+      },
+      "n_rows_grid": 80727,
+      "start": "2023-11-07 11:15:00",
+      "end": "2026-02-25 08:45:00"
+    },
+    "rule_stats": {
+      "rad_missing_before": 0.3743852738241233,
+      "rad_missing_after": 0.039912297001003384
+    },
+    "grid_rows": 80727,
+    "grid_days": 840.90625,
+    "common": {
+      "windows": {
+        "n_candidate": 3360,
+        "n_valid": 3184,
+        "fail_by_reason": {
+          "gap_T_in": 138,
+          "gap_RH_in": 142,
+          "gap_T_out": 139,
+          "gap_RH_out": 147,
+          "gap_Rad": 140,
+          "stale_PIPE_TEMP": 149,
+          "nan_after_fill": 152
+        }
+      },
+      "per_split": {
+        "train": 381,
+        "val": 48,
+        "test": 416,
+        "": 2339
+      },
+      "extra_masks": {
+        "test_w3": 415
+      },
+      "midnight_aligned_valid_days": 0,
+      "midnight_aligned_per_split": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "extended": {
+      "channels": [
+        "PIPE_TEMP"
+      ],
+      "windows": {
+        "n_candidate": 3360,
+        "n_valid": 3184,
+        "fail_by_reason": {
+          "gap_T_in": 138,
+          "gap_RH_in": 142,
+          "gap_T_out": 139,
+          "gap_RH_out": 147,
+          "gap_Rad": 140,
+          "stale_PIPE_TEMP": 149,
+          "nan_after_fill": 152
+        }
+      },
+      "per_split": {
+        "train": 381,
+        "val": 48,
+        "test": 416,
+        "": 2339
+      }
+    }
+  }
+]
